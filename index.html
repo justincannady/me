@@ -102,34 +102,16 @@
       <div class="flex items-center justify-between h-16 sm:h-20">
         <!-- Brand Wordmark with Custom Digital-Natural Balance Emblem -->
         <a href="#top" class="group flex items-center gap-3 focus:outline-none focus-visible:ring-2 focus-visible:ring-harbor rounded-full pr-2">
-          <div class="w-10 h-10 rounded-full bg-mint border border-harbor/15 flex items-center justify-center group-hover:border-harbor/40 transition-colors">
-            <!-- Custom Minimalist SVG: Botanical Leaf (left) transitioning into Circuit Traces & Nodes (right) -->
-            <svg class="w-6 h-6" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-              <!-- Central stem / bus -->
-              <path d="M18 28.5V9.5" stroke="#044259" stroke-width="1.4" stroke-linecap="round" />
-              <!-- Natural side: delicate botanical leaf & vein -->
-              <path d="M18 23.5C11.8 23 9 17.6 10.6 11.4C14.6 11.4 17.5 14 18 18.2" stroke="#1E5631" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
-              <path d="M18 18.6C15.5 17.9 13.7 16.3 12.6 14.2" stroke="#1E5631" stroke-width="1.15" stroke-linecap="round" />
-              <!-- Digital side: fine circuit traces & nodes -->
-              <path d="M18 14H22.6L25.2 11.4" stroke="#044259" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
-              <path d="M18 19.6H23.6L25.8 21.8" stroke="#044259" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
-              <circle cx="26.1" cy="10.5" r="1.7" fill="#044259" />
-              <circle cx="26.5" cy="22.5" r="1.7" fill="#044259" />
-              <circle cx="18" cy="8.5" r="1.5" fill="#1E5631" />
-            </svg>
-          </div>
           <div class="leading-tight">
-            <span class="block font-semibold text-lg sm:text-xl text-harbor tracking-tight">Justin Cannady</span>
+            <span class="block font-semibold text-lg sm:text-xl text-harbor tracking-tight">Justin L. Cannady</span>
           </div>
         </a>
 
         <!-- Desktop Navigation Links -->
         <nav class="hidden lg:flex items-center gap-6 text-sm font-medium text-slatebody" aria-label="Primary Navigation">
-          <a href="#research" class="hover:text-harbor transition-colors">Research &amp; Grants</a>
           <a href="#experience" class="hover:text-harbor transition-colors">Experience</a>
-          <a href="#publications" class="hover:text-harbor transition-colors">Publications</a>
-          <a href="#rooted" class="hover:text-homestead transition-colors">Rooted in Community</a>
-          <a href="#credentials" class="hover:text-harbor transition-colors">Background</a>
+          <a href="#publications" class="hover:text-harbor transition-colors">Publications & Projects</a>
+          <a href="#credentials" class="hover:text-harbor transition-colors">Education & Skills</a>
         </nav>
 
         <!-- Desktop Pill CTA & Mobile Menu Toggle -->
@@ -154,10 +136,8 @@
 
     <!-- Mobile Slide-Down Drawer -->
     <div id="mobile-menu" class="hidden lg:hidden border-t border-organicborder bg-white px-4 pt-3 pb-5 space-y-1.5 shadow-soft">
-      <a href="#research" class="mobile-nav-link block px-4 py-2.5 rounded-2xl text-sm font-medium text-harbor hover:bg-mint/60">Research &amp; Grants</a>
       <a href="#experience" class="mobile-nav-link block px-4 py-2.5 rounded-2xl text-sm font-medium text-harbor hover:bg-mint/60">Experience</a>
-      <a href="#publications" class="mobile-nav-link block px-4 py-2.5 rounded-2xl text-sm font-medium text-harbor hover:bg-mint/60">Publications</a>
-      <a href="#rooted" class="mobile-nav-link block px-4 py-2.5 rounded-2xl text-sm font-medium text-homestead hover:bg-mint/60">Rooted in Community</a>
+      <a href="#publications" class="mobile-nav-link block px-4 py-2.5 rounded-2xl text-sm font-medium text-harbor hover:bg-mint/60">Publications & Projects</a>
       <a href="#credentials" class="mobile-nav-link block px-4 py-2.5 rounded-2xl text-sm font-medium text-harbor hover:bg-mint/60">Background</a>
       <div class="pt-2">
         <a href="#contact" class="mobile-nav-link w-full inline-flex items-center justify-center bg-harbor text-white hover:bg-homestead px-5 py-3 rounded-full text-sm font-medium transition-colors">
@@ -176,20 +156,27 @@
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
 
           <!-- Left Column: Intro & CTAs -->
-          <div class="lg:col-span-7 space-y-6">
-            <!-- Clean Eyebrow Pill (No degrees or certifications) -->
-            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-mint text-harbor border border-harbor/10">
-              <span class="w-2 h-2 rounded-full bg-homestead"></span>
-              <span class="font-mono text-xs font-normal tracking-wide">
-                Northern Lights Collaborative · University of Minnesota
-              </span>
-            </div>
+          <div class="lg:col-span-12 space-y-6">
 
             <!-- Refined, Airy Headline (weight 500/600 max) -->
             <h1 class="text-4xl sm:text-5xl lg:text-[3.15rem] font-semibold text-harbor leading-[1.16] tracking-tight">
-              Turning complex systems into clear frameworks—from research to the classroom.
+              Turning complex systems into clear frameworks for engaging all learners.
             </h1>
+          </div>
 
+          <!-- Right Column: Interactive "Framework Focus Card" -->
+          <div class="lg:col-span-4">
+            <div class="bg-white rounded-3xl border border-organicborder shadow-soft overflow-hidden">
+              <!-- Tab Panels with Subtle Workshop Dot-Grid -->
+              <div class="p-6 bg-workshop-dots min-h-[260px] flex flex-col justify-between">
+                <!-- Panel 1: Participatory Design -->
+                <div id="panel-participatory" role="tabpanel" aria-labelledby="tab-participatory" class="framework-panel space-y-4">
+                  <img src="headshot.jpeg" alt="Justin Cannady headshot" class="w-full aspect-square object-contain rounded-2xl border border-organicborder" />
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="lg:col-span-8 space-y-6">
             <!-- Light, Crisp Subheadline -->
             <p class="text-base sm:text-lg text-slatebody leading-relaxed max-w-2xl font-light">
               Head of Learner Experience and Design at the <strong class="font-medium text-harbor">Northern Lights Collaborative for Computing Education</strong>. I partner with educators, students, and communities to build inclusive K-12 computer science and AI learning experiences.
@@ -210,7 +197,7 @@
                 <svg class="w-4 h-4 text-ochre" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
                   <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
                 </svg>
-                <span>Copy jcannady@umn.edu</span>
+                <span>Copy cannady.justin@gmail.com</span>
               </button>
 
               <a href="https://orcid.org/0000-0002-0351-650X" target="_blank" rel="noopener noreferrer"
@@ -222,92 +209,7 @@
             </div>
           </div>
 
-          <!-- Right Column: Interactive "Framework Focus Card" -->
-          <div class="lg:col-span-5">
-            <div class="bg-white rounded-3xl border border-organicborder shadow-soft overflow-hidden">
-              <!-- Index Card Header -->
-              <div class="px-6 py-4 bg-meadow/80 border-b border-organicborder flex items-center justify-between">
-                <div class="flex items-center gap-2">
-                  <span class="w-2.5 h-2.5 rounded-full bg-ochre"></span>
-                  <span class="font-mono text-xs font-medium uppercase tracking-wider text-harbor">
-                    Framework Focus Card
-                  </span>
-                </div>
-                <span class="font-mono text-[11px] text-slatebody/70">3 PILLARS</span>
-              </div>
 
-              <!-- Keyboard-Navigable Index-Card Tabs -->
-              <div class="px-5 pt-4 bg-white border-b border-organicborder flex gap-1.5 overflow-x-auto"
-                   role="tablist" aria-label="Core Framework Pillars">
-                <button type="button" role="tab" id="tab-participatory" aria-selected="true" aria-controls="panel-participatory"
-                        class="framework-tab shrink-0 px-3.5 py-2.5 rounded-t-2xl text-xs font-medium border-t border-x border-organicborder bg-harbor text-white transition-colors">
-                  Participatory Design
-                </button>
-                <button type="button" role="tab" id="tab-standards" aria-selected="false" aria-controls="panel-standards"
-                        class="framework-tab shrink-0 px-3.5 py-2.5 rounded-t-2xl text-xs font-medium border-t border-x border-transparent bg-meadow text-slatebody hover:text-harbor transition-colors">
-                  2026 CSTA Standards
-                </button>
-                <button type="button" role="tab" id="tab-rooted" aria-selected="false" aria-controls="panel-rooted"
-                        class="framework-tab shrink-0 px-3.5 py-2.5 rounded-t-2xl text-xs font-medium border-t border-x border-transparent bg-meadow text-slatebody hover:text-homestead transition-colors">
-                  Rooted in Community
-                </button>
-              </div>
-
-              <!-- Tab Panels with Subtle Workshop Dot-Grid -->
-              <div class="p-6 bg-workshop-dots min-h-[260px] flex flex-col justify-between">
-                <!-- Panel 1: Participatory Design -->
-                <div id="panel-participatory" role="tabpanel" aria-labelledby="tab-participatory" class="framework-panel space-y-4">
-                  <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-mint text-harbor font-mono text-[11px] font-medium">
-                    PILLAR 01 · CO-DESIGN &amp; EQUITY
-                  </div>
-                  <h2 class="text-xl font-semibold text-harbor leading-snug">
-                    Intergenerational Participatory Design
-                  </h2>
-                  <p class="text-sm font-light text-slatebody leading-relaxed bg-white/90 p-4 rounded-2xl border border-organicborder">
-                    Co-designing K-12 CS and AI learning experiences alongside students and teachers—centering <strong class="font-medium text-harbor">multilingual learners and students with disabilities</strong>, backed by research-informed tools like the <strong class="font-medium text-harbor">CSLearning AID Checklist</strong>.
-                  </p>
-                  <div class="flex items-center justify-between font-mono text-[11px] text-slatebody/80 pt-1">
-                    <span>TOOL: CSLearning AID Checklist</span>
-                    <a href="https://hdl.handle.net/11299/277118" target="_blank" rel="noopener noreferrer" class="text-ochre font-medium hover:underline">White Paper &nearr;</a>
-                  </div>
-                </div>
-
-                <!-- Panel 2: 2026 CSTA Standards -->
-                <div id="panel-standards" role="tabpanel" aria-labelledby="tab-standards" class="framework-panel hidden space-y-4">
-                  <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-ochre/15 text-ochre font-mono text-[11px] font-medium">
-                    PILLAR 02 · NATIONAL STANDARDS
-                  </div>
-                  <h2 class="text-xl font-semibold text-harbor leading-snug">
-                    2026 CSTA PK-12 Standards Leadership
-                  </h2>
-                  <p class="text-sm font-light text-slatebody leading-relaxed bg-white/90 p-4 rounded-2xl border border-organicborder">
-                    Serving as <strong class="font-medium text-harbor">Middle School Lead</strong> on the K-12 Standards Writing Team—applying research to co-construct sociotechnical ethics, human-centered AI literacy, and accessible pathways for every classroom.
-                  </p>
-                  <div class="flex items-center justify-between font-mono text-[11px] text-slatebody/80 pt-1">
-                    <span>ROLE: Middle School Lead (2024–2026)</span>
-                    <span class="text-harbor font-medium">CSTA 2026 Keynote</span>
-                  </div>
-                </div>
-
-                <!-- Panel 3: Rooted in Community -->
-                <div id="panel-rooted" role="tabpanel" aria-labelledby="tab-rooted" class="framework-panel hidden space-y-4">
-                  <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-homestead/12 text-homestead font-mono text-[11px] font-medium">
-                    PILLAR 03 · PLACE-BASED STEM
-                  </div>
-                  <h2 class="text-xl font-semibold text-homestead leading-snug">
-                    Sustainable Ag, Hydroponics &amp; AI
-                  </h2>
-                  <p class="text-sm font-light text-slatebody leading-relaxed bg-white/90 p-4 rounded-2xl border border-organicborder">
-                    Connecting sustainable agriculture, hydroponics, micro:bit sensors, Indigenous knowledge, and <strong class="font-medium text-homestead">AI-integrated K-12 food science education</strong>—grounded in daily stewardship at Dolomite Farm.
-                  </p>
-                  <div class="flex items-center justify-between font-mono text-[11px] text-slatebody/80 pt-1">
-                    <span>PARTNERS: UMN · Purdue · Carleton</span>
-                    <a href="#rooted" class="text-homestead font-medium hover:underline">Read More &darr;</a>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
 
         </div>
       </div>
@@ -344,143 +246,6 @@
     </section>
 
     <!-- =====================================================================
-         4. GRANT & PROPOSAL LEADERSHIP SECTION
-         ===================================================================== -->
-    <section id="research" class="py-16 sm:py-24 border-t border-organicborder">
-      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12 reveal">
-          <div class="max-w-2xl">
-            <span class="inline-block font-mono text-xs uppercase tracking-widest text-homestead font-medium mb-2">
-              01 // Research &amp; Grant Leadership
-            </span>
-            <h2 class="text-3xl sm:text-4xl font-semibold text-harbor tracking-tight">
-              Proposals, Partnerships &amp; Funded Impact
-            </h2>
-          </div>
-          <p class="text-sm sm:text-base font-light text-slatebody max-w-md">
-            Leading multi-institutional initiatives that translate inclusive CS and AI research directly into K-12 classrooms.
-          </p>
-        </div>
-
-        <!-- 2-Column Grid of Grant Cards -->
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 reveal">
-          <!-- Card 1 -->
-          <article class="bg-white rounded-3xl border border-organicborder p-7 shadow-soft hover:shadow-softHover transition-shadow flex flex-col justify-between">
-            <div>
-              <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
-                <span class="font-mono text-[11px] font-medium uppercase px-3 py-1 rounded-full bg-mint text-harbor">
-                  PI / Project Director
-                </span>
-                <span class="font-mono text-xs text-slatebody/75">2026</span>
-              </div>
-              <h3 class="text-xl font-semibold text-harbor leading-snug mb-2.5">
-                Rooted in Community: AI-Integrated K-12 Food and Agricultural Science Education
-              </h3>
-              <p class="text-sm font-light text-slatebody leading-relaxed">
-                Multi-institutional proposal with the <strong class="font-medium text-harbor">University of Minnesota, Purdue University, and Carleton College</strong>, connecting AI-integrated computing with food and agricultural science for students and educators.
-              </p>
-            </div>
-            <div class="mt-5 pt-4 border-t border-organicborder flex items-center justify-between font-mono text-[11px] text-homestead font-medium">
-              <span>UMN · PURDUE · CARLETON</span>
-              <span>FOOD &amp; AG SCIENCE</span>
-            </div>
-          </article>
-
-          <!-- Card 2 -->
-          <article class="bg-white rounded-3xl border border-organicborder p-7 shadow-soft hover:shadow-softHover transition-shadow flex flex-col justify-between">
-            <div>
-              <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
-                <span class="font-mono text-[11px] font-medium uppercase px-3 py-1 rounded-full bg-mint text-harbor">
-                  Principal Investigator
-                </span>
-                <span class="font-mono text-xs text-slatebody/75">2026</span>
-              </div>
-              <h3 class="text-xl font-semibold text-harbor leading-snug mb-2.5">
-                Elevating Student Voices: Intergenerational Participatory Design for Middle School AI &amp; CS
-              </h3>
-              <p class="text-sm font-light text-slatebody leading-relaxed">
-                NSF-style research-practice partnership proposal focused on improving middle school AI and CS learning experiences with <strong class="font-medium text-harbor">multilingual learners and students with disabilities</strong>.
-              </p>
-            </div>
-            <div class="mt-5 pt-4 border-t border-organicborder flex items-center justify-between font-mono text-[11px] text-harbor font-medium">
-              <span>NSF-STYLE RPP</span>
-              <span>PARTICIPATORY DESIGN</span>
-            </div>
-          </article>
-
-          <!-- Card 3 -->
-          <article class="bg-white rounded-3xl border border-organicborder p-7 shadow-soft hover:shadow-softHover transition-shadow flex flex-col justify-between">
-            <div>
-              <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
-                <span class="font-mono text-[11px] font-medium uppercase px-3 py-1 rounded-full bg-homestead/12 text-homestead">
-                  Co-PI · Funded
-                </span>
-                <span class="font-mono text-xs font-medium text-harbor">$70,000 · 2025</span>
-              </div>
-              <h3 class="text-xl font-semibold text-harbor leading-snug mb-2.5">
-                Computer Science for Every Classroom
-              </h3>
-              <p class="text-sm font-light text-slatebody leading-relaxed">
-                Minnesota Department of Education course grant expanding educator preparation and practical, inclusive computer science integration statewide.
-              </p>
-            </div>
-            <div class="mt-5 pt-4 border-t border-organicborder flex items-center justify-between font-mono text-[11px] text-homestead font-medium">
-              <span>MINNESOTA DEPT. OF EDUCATION</span>
-              <span>FUNDED</span>
-            </div>
-          </article>
-
-          <!-- Card 4 -->
-          <article class="bg-white rounded-3xl border border-organicborder p-7 shadow-soft hover:shadow-softHover transition-shadow flex flex-col justify-between">
-            <div>
-              <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
-                <span class="font-mono text-[11px] font-medium uppercase px-3 py-1 rounded-full bg-ochre/15 text-ochre">
-                  Co-Principal Investigator
-                </span>
-                <span class="font-mono text-xs font-medium text-harbor">$2.5M · 2026</span>
-              </div>
-              <h3 class="text-xl font-semibold text-harbor leading-snug mb-2.5">
-                MN-ALE FIPSE Proposal
-              </h3>
-              <p class="text-sm font-light text-slatebody leading-relaxed">
-                Large-scale initiative focused on AI-enhanced learning and sustainable, human-centered educator support across Minnesota schools.
-              </p>
-            </div>
-            <div class="mt-5 pt-4 border-t border-organicborder flex items-center justify-between font-mono text-[11px] text-ochre font-medium">
-              <span>FIPSE PROPOSAL</span>
-              <span>AI &amp; EDUCATOR SUPPORT</span>
-            </div>
-          </article>
-        </div>
-
-        <!-- Prior Grant Development & Research Support -->
-        <div class="mt-6 bg-white rounded-3xl border border-organicborder p-7 shadow-soft reveal">
-          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-5">
-            <h3 class="text-lg font-semibold text-harbor">Grant Development &amp; Research Support</h3>
-            <span class="font-mono text-xs text-homestead font-medium uppercase">Awarded Federal Grants</span>
-          </div>
-          <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
-            <div class="p-4 rounded-2xl bg-meadow border border-organicborder">
-              <p class="font-mono text-xs text-ochre font-medium">CSforAll #2318354 · 2023</p>
-              <p class="text-2xl font-semibold text-harbor mt-1">$1,999,941</p>
-              <p class="text-xs font-light text-slatebody mt-1">National Center for CS Education grant &amp; research proposal support.</p>
-            </div>
-            <div class="p-4 rounded-2xl bg-meadow border border-organicborder">
-              <p class="font-mono text-xs text-ochre font-medium">EIR Lone Star AP CSP · 2019</p>
-              <p class="text-2xl font-semibold text-harbor mt-1">$3,999,921</p>
-              <p class="text-xs font-light text-slatebody mt-1">EIR #U411C190037 grant writing &amp; review at NMSI.</p>
-            </div>
-            <div class="p-4 rounded-2xl bg-meadow border border-organicborder">
-              <p class="font-mono text-xs text-ochre font-medium">NSF STEM+C #1837687 · 2018</p>
-              <p class="text-2xl font-semibold text-harbor mt-1">$999,953</p>
-              <p class="text-xs font-light text-slatebody mt-1">UTeach &amp; NYC Design Research Partnership for underrepresented urban youth.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- =====================================================================
          5. CAREER JOURNEY (Expandable Accordion Cards)
          ===================================================================== -->
     <section id="experience" class="py-16 sm:py-24 border-t border-organicborder">
@@ -488,7 +253,7 @@
         <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12 reveal">
           <div class="max-w-2xl">
             <span class="inline-block font-mono text-xs uppercase tracking-widest text-ochre font-medium mb-2">
-              02 // Career Journey
+              01 // Career Journey
             </span>
             <h2 class="text-3xl sm:text-4xl font-semibold text-harbor tracking-tight">
               Classroom Roots to National Leadership
@@ -640,13 +405,13 @@
       <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="max-w-3xl mb-8 reveal">
           <span class="inline-block font-mono text-xs uppercase tracking-widest text-homestead font-medium mb-2">
-            03 // Scholarship &amp; Speaking
+            02 // Scholarship &amp; Speaking
           </span>
           <h2 class="text-3xl sm:text-4xl font-semibold text-harbor tracking-tight">
-            Publications, Keynotes &amp; Presentations
+            Publications, Curriculum, &amp; Presentations
           </h2>
           <p class="text-sm sm:text-base font-light text-slatebody mt-2">
-            Peer-reviewed proceedings, national standards keynotes, sustainable ag/CS sessions, and workshops (2017–2027).
+            Peer-reviewed proceedings, national standards keynotes, sustainable ag/CS sessions, and workshops.
           </p>
         </div>
 
@@ -659,19 +424,19 @@
             </button>
             <button type="button" data-filter="peer-reviewed"
                     class="pub-tab px-4 py-2 rounded-full text-xs sm:text-sm font-medium transition-colors bg-white text-slatebody border border-organicborder hover:border-harbor hover:text-harbor">
-              Peer-Reviewed Papers
+              Peer-Reviewed Papers and Publications
             </button>
-            <button type="button" data-filter="keynotes"
+            <button type="button" data-filter="presentations"
                     class="pub-tab px-4 py-2 rounded-full text-xs sm:text-sm font-medium transition-colors bg-white text-slatebody border border-organicborder hover:border-harbor hover:text-harbor">
-              Keynotes &amp; Standards
-            </button>
-            <button type="button" data-filter="ag-cs"
-                    class="pub-tab px-4 py-2 rounded-full text-xs sm:text-sm font-medium transition-colors bg-white text-slatebody border border-organicborder hover:border-homestead hover:text-homestead">
-              Ag, Hydroponics &amp; CS
+              Presentations
             </button>
             <button type="button" data-filter="workshops"
                     class="pub-tab px-4 py-2 rounded-full text-xs sm:text-sm font-medium transition-colors bg-white text-slatebody border border-organicborder hover:border-harbor hover:text-harbor">
-              Workshops &amp; Media
+              Professional Development Workshops
+            </button>
+            <button type="button" data-filter="curriculum"
+                    class="pub-tab px-4 py-2 rounded-full text-xs sm:text-sm font-medium transition-colors bg-white text-slatebody border border-organicborder hover:border-harbor hover:text-harbor">
+              Curriculum &amp; Other Media
             </button>
           </div>
 
@@ -699,84 +464,13 @@
     </section>
 
     <!-- =====================================================================
-         7. "ROOTED IN COMMUNITY" SECTION (Dolomite Farm Connection)
-         ===================================================================== -->
-    <section id="rooted" class="py-16 sm:py-24 border-t border-organicborder">
-      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="bg-white rounded-3xl border border-organicborder shadow-soft overflow-hidden reveal">
-          <div class="grid grid-cols-1 lg:grid-cols-12">
-            <!-- Left Content -->
-            <div class="lg:col-span-7 p-8 sm:p-10 lg:p-12 space-y-5">
-              <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-mint text-homestead font-mono text-xs font-medium">
-                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M7 20h10" /><path d="M10 20c5.5-2.5.8-6.4 3-10" /><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z" /><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z" />
-                </svg>
-                <span>DOLOMITE, ALABAMA · STEWARDSHIP &amp; PRACTICE</span>
-              </div>
-
-              <h2 class="text-3xl sm:text-4xl font-semibold text-harbor tracking-tight leading-tight">
-                Rooted in Community
-              </h2>
-
-              <p class="text-lg font-medium text-homestead leading-snug">
-                Sustainable growing and community resilience aren’t just research themes—they’re daily practice.
-              </p>
-
-              <p class="text-sm sm:text-base font-light text-slatebody leading-relaxed">
-                Outside of university research and national standards committees, I am the founder and steward of <strong class="font-medium text-harbor">Dolomite Farm</strong> in Dolomite, Alabama. Tending seasonal produce, experimenting with hydroponics, and caring for a family homestead directly sparks the authentic, place-based K-12 STEM, sensor, and AI curriculum I build with educators.
-              </p>
-
-              <div class="pt-2">
-                <a href="https://dolomite.farm" target="_blank" rel="noopener noreferrer"
-                   class="inline-flex items-center gap-2 bg-homestead text-white hover:bg-harbor px-6 py-3.5 rounded-full text-sm font-medium transition-colors shadow-soft">
-                  <span>Visit Dolomite Farm</span>
-                  <span aria-hidden="true">&nearr;</span>
-                </a>
-              </div>
-            </div>
-
-            <!-- Right Organic Visual Panel -->
-            <div class="lg:col-span-5 bg-mint/60 p-8 sm:p-10 flex flex-col justify-center border-t lg:border-t-0 lg:border-l border-organicborder">
-              <div class="bg-white rounded-3xl p-6 border border-organicborder shadow-soft space-y-4">
-                <p class="font-mono text-xs uppercase tracking-wider text-homestead font-medium">From Soil to Sensors</p>
-                <div class="space-y-3">
-                  <div class="flex items-start gap-3">
-                    <span class="w-8 h-8 rounded-full bg-mint text-homestead flex items-center justify-center font-mono text-xs font-medium shrink-0">01</span>
-                    <div>
-                      <p class="text-sm font-semibold text-harbor">Hydroponics &amp; Micro:bits</p>
-                      <p class="text-xs font-light text-slatebody mt-0.5">Hands-on environmental sensing for K-12 classrooms.</p>
-                    </div>
-                  </div>
-                  <div class="flex items-start gap-3">
-                    <span class="w-8 h-8 rounded-full bg-mint text-homestead flex items-center justify-center font-mono text-xs font-medium shrink-0">02</span>
-                    <div>
-                      <p class="text-sm font-semibold text-harbor">AI-Integrated Food Science</p>
-                      <p class="text-xs font-light text-slatebody mt-0.5">Connecting local food systems with ethical data &amp; AI literacy.</p>
-                    </div>
-                  </div>
-                  <div class="flex items-start gap-3">
-                    <span class="w-8 h-8 rounded-full bg-mint text-homestead flex items-center justify-center font-mono text-xs font-medium shrink-0">03</span>
-                    <div>
-                      <p class="text-sm font-semibold text-harbor">Neighborly Sustainability</p>
-                      <p class="text-xs font-light text-slatebody mt-0.5">Growing fresh produce and community resilience in Alabama.</p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- =====================================================================
          8. EDUCATION, CERTIFICATIONS & TECHNICAL TOOLKIT
          ===================================================================== -->
     <section id="credentials" class="py-16 sm:py-24 border-t border-organicborder">
       <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="max-w-3xl mb-12 reveal">
           <span class="inline-block font-mono text-xs uppercase tracking-widest text-ochre font-medium mb-2">
-            04 // Background &amp; Toolkit
+            03 // Background &amp; Toolkit
           </span>
           <h2 class="text-3xl sm:text-4xl font-semibold text-harbor tracking-tight">
             Education, Credentials &amp; Technologies
@@ -922,9 +616,9 @@
           <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-3xl p-6 sm:p-7 space-y-4">
             <p class="font-mono text-xs uppercase tracking-wider text-mint">Direct Contact</p>
             <div class="flex flex-wrap items-center gap-3">
-              <a href="mailto:jcannady@umn.edu"
+              <a href="mailto:cannady.justin@gmail.com"
                  class="inline-flex items-center justify-center bg-white text-harbor hover:bg-mint px-5 py-3 rounded-full text-sm font-semibold transition-colors">
-                jcannady@umn.edu
+                cannady.justin@gmail.com
               </a>
               <button type="button" data-copy-email
                       class="inline-flex items-center justify-center bg-ochre text-white hover:bg-ochre/90 px-4 py-3 rounded-full text-xs font-medium transition-colors">
@@ -957,7 +651,6 @@
           </svg>
           <p>&copy; 2026 Justin Cannady</p>
         </div>
-        <p>Northern Lights Collaborative for Computing Education · University of Minnesota</p>
       </div>
     </div>
   </footer>
@@ -1012,7 +705,7 @@
       });
 
       // -------------------------------------------------------------------
-      // 2. Publications Data (2017–2027, Strictly from Resume)
+      // 2. Publications Data
       // -------------------------------------------------------------------
       const publications = [
         {
@@ -1027,8 +720,8 @@
         },
         {
           year: '2027',
-          category: 'keynotes',
-          badge: 'AERA 2027 · Standards',
+          category: 'peer-reviewed',
+          badge: 'AERA 2027 · In Press',
           title: 'Applying research to standards: Co-constructing sociotechnical ethics in the 2026 CSTA standards',
           authors: 'Cannady, J., Lachney, M., Phelps, D., Santo, R., Ryoo, J., Morrell, P., Koressel, J., & Twarek, B.',
           venue: 'American Educational Research Association (AERA) Annual Meeting, Toronto, ON, Canada.',
@@ -1057,8 +750,8 @@
         },
         {
           year: '2027',
-          category: 'keynotes',
-          badge: 'SIGCSE TS 2027 · Standards',
+          category: 'peer-reviewed',
+          badge: 'SIGCSE TS 2027 · Peer-Reviewed',
           title: 'Revising the CSTA K-12 CS standards: Lessons learned and implications for the field',
           authors: 'Hubbard Cheuoua, A., Koressel, J., Cannady, J. L., Corricelli, J., Kao, Y., Sedgwick, V., & Twarek, B.',
           venue: 'Proceedings of the 58th ACM Technical Symposium on Computer Science Education V.1 (pp. 1–7). ACM.',
@@ -1067,7 +760,7 @@
         },
         {
           year: '2026',
-          category: 'keynotes',
+          category: 'presentations',
           badge: 'CSTA 2026 · Keynote',
           title: 'Keynote: The Next Generation of CS Education: Launching the 2026 CSTA PK-12 Standards',
           authors: 'Cannady, J., Cocchiola, J., Patel, J., & Waite, J.',
@@ -1078,7 +771,7 @@
         {
           year: '2026',
           category: 'peer-reviewed',
-          badge: 'RHTTE / SITE 2026 · Peer-Reviewed',
+          badge: 'RHTTE / SITE 2026 · Best Paper Award',
           title: 'A Landscape Analysis of K-8 Integrated Computer Science Lessons: Instructional Quality, Inclusion, and Accessibility Across Curricula',
           authors: 'Cannady, J., Rosato, J., Schonfeld, P., & Cozzolino, T.',
           venue: '2026 Research Highlights in Technology and Teacher Education (pp. 53–74). AACE.',
@@ -1098,7 +791,7 @@
         {
           year: '2025',
           category: 'peer-reviewed',
-          badge: 'White Paper · UMN',
+          badge: 'UMN ·  White Paper',
           title: 'CSLearning AID Checklist: A Research-Informed Tool for Inclusive K-8 CS Integration',
           authors: 'Cannady, J., Rosato, J., Schonfeld, P., & Cozzolino, T.',
           venue: 'Northern Lights Collaborative for Computing Education, University of Minnesota.',
@@ -1107,8 +800,8 @@
         },
         {
           year: '2025',
-          category: 'ag-cs',
-          badge: 'NSTA 2025 · Ag & CS',
+          category: 'presentations',
+          badge: 'NSTA 2025 · Presentation',
           title: 'Rooted in Code: Exploring Sustainable Agriculture with Hydroponics, Sensors, and Indigenous Knowledge',
           authors: 'Cannady, J., & Cozzolino, T.',
           venue: '2025 National Science Teachers Association Conference, Minneapolis, MN.',
@@ -1117,8 +810,8 @@
         },
         {
           year: '2025',
-          category: 'ag-cs',
-          badge: 'CSTA 2025 · Hydroponics & CS',
+          category: 'presentations',
+          badge: 'CSTA 2025 · Presentation',
           title: 'Sprouting Fresh Ideas with Hydroponics and Micro:bits',
           authors: 'Cannady, J., & Walsh, L.',
           venue: '2025 Computer Science Teachers Association Conference, Cleveland, OH.',
@@ -1127,8 +820,8 @@
         },
         {
           year: '2025',
-          category: 'workshops',
-          badge: 'CSTA 2025 · Workshop',
+          category: 'presentations',
+          badge: 'CSTA 2025 · Presentation',
           title: 'Checking for Inclusion: A Practical Guide for Selecting K-8 Integrated CS Lessons',
           authors: 'Cannady, J.',
           venue: '2025 Computer Science Teachers Association Conference, Cleveland, OH.',
@@ -1137,8 +830,8 @@
         },
         {
           year: '2025',
-          category: 'workshops',
-          badge: 'CSTA 2025 · Equity Toolkit',
+          category: 'presentations',
+          badge: 'CSTA 2025 · Presentation',
           title: 'The Power of Words in CS Education: Expanding Your Justice-Focused Toolkit',
           authors: 'Cannady, J., Antoine, A., Crawford, C., Childs, J., Dunton, S., & De Jesus, S.',
           venue: '2025 Computer Science Teachers Association Conference, Cleveland, OH.',
@@ -1148,7 +841,7 @@
         {
           year: '2025',
           category: 'peer-reviewed',
-          badge: 'SIGCSE 2025 · Proceedings',
+          badge: 'SIGCSE 2025 · Peer-Reviewed',
           title: 'Iterative Development of an Evaluative Checklist for Integrated Computer Science Lessons in K-8',
           authors: 'Cannady, J.',
           venue: 'Proceedings of the 56th ACM Technical Symposium on Computer Science Education V.2.',
@@ -1158,7 +851,7 @@
         {
           year: '2025',
           category: 'peer-reviewed',
-          badge: 'SIGCSE 2025 · Proceedings',
+          badge: 'SIGCSE 2025 · Peer-Reviewed',
           title: 'Piloting Intergenerational Participatory Design with Students & Teachers to Develop Integrated K-8 CS Learning Experiences',
           authors: 'Salac, J., & Cannady, J.',
           venue: 'Proceedings of the 56th ACM Technical Symposium on Computer Science Education V.2.',
@@ -1168,7 +861,7 @@
         {
           year: '2024',
           category: 'peer-reviewed',
-          badge: 'SIGCSE 2024 · Proceedings',
+          badge: 'SIGCSE 2024 · Peer-Reviewed',
           title: 'Exploring Collaboration as a Bridge to K-8 CS Integration',
           authors: 'Cannady, J., Rosato, J., & Schonfeld, P.',
           venue: 'Proceedings of the 55th ACM Technical Symposium on Computer Science Education V.2 (pp. 1590–1591).',
@@ -1178,7 +871,7 @@
         {
           year: '2023',
           category: 'peer-reviewed',
-          badge: 'RESPECT 2023 · Proceedings',
+          badge: 'RESPECT 2023 · Peer-Reviewed',
           title: 'The Continued Journey Toward Including All Students: Results From a Mobile CSP Audit',
           authors: 'Cannady, J., & Rosato, J.',
           venue: 'Proceedings of the 2023 Conference on Research in Equitable and Sustained Participation in Engineering, Computing, and Technology (RESPECT).',
@@ -1187,35 +880,257 @@
         },
         {
           year: '2023',
-          category: 'workshops',
+          category: 'curriculum',
           badge: 'Essay · Media',
           title: 'The Price of Passion: How Codependency Flourishes in Nonprofit Careers',
           authors: 'Cannady, J.',
           venue: 'Community-Centric Fundraising (January 2023).',
+          url: 'https://communitycentricfundraising.org/2023/01/02/the-price-of-passion-how-codependency-flourishes-in-nonprofit-careers/',
+          urlLabel: 'communitycentricfundraising.org/2023/01/02/the-price-of-passion-how-codependency-flourishes-in-nonprofit-careers/'
+        },
+        {
+          year: '2020',
+          category: 'curriculum',
+          badge: 'Podcast · Media',
+          title: 'Project-Based Learning in Computer Science with Justin Cannady',
+          authors: 'Cannady, J.',
+          venue: '#CSK8 Podcast, Online (Spring 2020).',
+          url: 'https://csk8.libsyn.com/project-based-learning-in-computer-science-with-justin-cannady',
+          urlLabel: 'csk8.libsyn.com/project-based-learning-in-computer-science-with-justin-cannady'
+        },
+        {
+          year: '2025',
+          category: 'presentations',
+          badge: 'CSTA 2025 · Presentation',
+          title: 'K-5 Standards Revision: Designing the Future Together!',
+          authors: 'Koressel, J., Sedgwick, V., Cannady, J., Corricelli, J., & Twarek, B.',
+          venue: '2025 Computer Science Teachers Association Conference, Cleveland, OH.',
+          url: null,
+          urlLabel: null
+        },
+        {
+          year: '2025',
+          category: 'presentations',
+          badge: 'CSTA 2025 · Presentation',
+          title: 'Middle School Standards Revision: Designing the Future Together!',
+          authors: 'Koressel, J., Cannady, J., Corricelli, J., Sedgwick, V., & Twarek, B.',
+          venue: '2025 Computer Science Teachers Association Conference, Cleveland, OH.',
+          url: null,
+          urlLabel: null
+        },
+        {
+          year: '2025',
+          category: 'presentations',
+          badge: 'CSTA 2025 · Presentation',
+          title: 'High School Standards Revision: Designing the Future Together!',
+          authors: 'Koressel, J., Corricelli, J., Sedgwick, V., Cannady, J., & Twarek, B.',
+          venue: '2025 Computer Science Teachers Association Conference, Cleveland, OH.',
+          url: null,
+          urlLabel: null
+        },
+        {
+          year: '2024',
+          category: 'presentations',
+          badge: 'NC State 2024 · Poster',
+          title: 'Integrating AI and Physical Computing to Empower Students',
+          authors: 'Barth, C., Walsh, L., Fennell, C., Girolimon, T., Gregory, J., & Cannady, J. [Mentor]',
+          venue: 'NC State Undergraduate Research & Creativity 2024 Summer Symposium, Online.',
+          url: null,
+          urlLabel: null
+        },
+        {
+          year: '2024',
+          category: 'workshops',
+          badge: 'CSTA 2024 · Workshop',
+          title: 'Alexa, What’s It Like In Space?',
+          authors: 'Cannady, J.',
+          venue: '2024 Computer Science Teachers Association Conference, Las Vegas, NV.',
+          url: null,
+          urlLabel: null
+        },
+        {
+          year: '2024',
+          category: 'presentations',
+          badge: 'CSTA 2024 · Presentation',
+          title: 'The Power of Words in CS Education',
+          authors: 'Antoine, A., Crawford, C., Childs, J., Cannady, J., Dunton, S., & De Jesus, S.',
+          venue: '2024 Computer Science Teachers Association Conference, Las Vegas, NV.',
           url: null,
           urlLabel: null
         },
         {
           year: '2020',
-          category: 'workshops',
-          badge: 'Podcast · Media',
-          title: 'Project-Based Learning in Computer Science with Justin Cannady',
+          category: 'presentations',
+          badge: 'CSTA 2020 · Presentation',
+          title: 'Strength in numbers: Leveraging collaborative learning networks to improve your CS teaching',
+          authors: 'Cannady, J., & Jenevein, S.',
+          venue: '2020 Computer Science Teachers Association Conference, Online.',
+          url: null,
+          urlLabel: null
+        },
+        {
+          year: '2019',
+          category: 'presentations',
+          badge: 'CSTA 2019 · Presentation',
+          title: 'Incorporating Project-Based Learning Effectively in the CS Classroom',
           authors: 'Cannady, J.',
-          venue: '#CSK8 Podcast, Online (Spring 2020).',
+          venue: '2019 Computer Science Teachers Association Conference, Houston, TX.',
+          url: null,
+          urlLabel: null
+        },
+        {
+          year: '2018',
+          category: 'presentations',
+          badge: 'AP Annual Conference 2018 · Presentation',
+          title: 'Project-Based Activities for AP Computer Science Principles',
+          authors: 'Cannady, J.',
+          venue: '2018 AP Annual Conference, Houston, TX.',
+          url: null,
+          urlLabel: null
+        },
+        {
+          year: '2018',
+          category: 'presentations',
+          badge: 'CSTA 2018 · Presentation',
+          title: 'Engage Students in Computer Science with UTeach CS Principles!',
+          authors: 'Cannady, J.',
+          venue: '2018 Computer Science Teachers Association Conference, Omaha, NE.',
+          url: null,
+          urlLabel: null
+        },
+        {
+          year: '2018',
+          category: 'presentations',
+          badge: 'UTeach 2018 · Presentation',
+          title: 'Integrating Computer Science in the UTeach Curriculum',
+          authors: 'Cannady, J., Meadows, L., & Brenner, J.',
+          venue: '2018 UTeach Conference, Austin, TX.',
           url: null,
           urlLabel: null
         },
         {
           year: '2018',
           category: 'peer-reviewed',
-          badge: 'SIGCSE 2018 · Proceedings',
+          badge: 'SIGCSE 2018 · Poster',
           title: 'Closing the Gender and Underrepresented Minority Gap in CS',
           authors: 'Ramsey, C., Cannady, J., & DeGraff, M.',
-          venue: 'Proceedings of the 49th ACM Technical Symposium on Computer Science Education (p. 1096).',
+          venue: 'Proceedings of the 49th Technical Symposium on Computer Science Education (p. 1096).',
           url: null,
           urlLabel: null
-        }
+        },
+        {
+          year: '2025',
+          category: 'curriculum',
+          badge: 'UMN · Curriculum Unit',
+          title: 'Surviving with Hydroponics Unit',
+          authors: 'Cannady, J.',
+          venue: 'Northern Lights Collaborative for Computing Education, University of Minnesota.',
+          url: 'https://northern-lights.umn.edu/resources/surviving-hydroponics-unit',
+          urlLabel: 'northern-lights.umn.edu/resources/surviving-hydroponics-unit'
+        },
+        {
+          year: '2025',
+          category: 'curriculum',
+          badge: 'UMN · Curriculum Unit',
+          title: 'Iskigamizigan: Sugar Bush Unit',
+          authors: 'Cannady, J.',
+          venue: 'Northern Lights Collaborative for Computing Education, University of Minnesota.',
+          url: 'https://northern-lights.umn.edu/resources/iskigamizigan-sugar-bush-unit',
+          urlLabel: 'northern-lights.umn.edu/resources/iskigamizigan-sugar-bush-unit'
+        },
+        {
+          year: '2026',
+          category: 'workshops',
+          badge: 'EmpowerMN CS+AI 2026 · Workshop',
+          title: 'AI in CS Education',
+          authors: 'Cannady, J. L., & Salac, J.',
+          venue: 'EmpowerMN CS, Northern Lights Collaborative for Computing Education, University of Minnesota.',
+          url: null,
+          urlLabel: null
+        },
+        {
+          year: '2025',
+          category: 'workshops',
+          badge: 'EmpowerMN CS 2025 · Workshop',
+          title: 'Intro to AI',
+          authors: 'Cannady, J. L., & Dogra, S.',
+          venue: 'EmpowerMN CS, Northern Lights Collaborative for Computing Education, University of Minnesota.',
+          url: null,
+          urlLabel: null
+        },
+        {
+          year: '2025',
+          category: 'workshops',
+          badge: 'SIGCSE 2025 · Workshop',
+          title: 'Empathy Quest: Understanding Diverse Learning Experiences in CS',
+          authors: 'Cannady, J. L.',
+          venue: 'Accessibility and Disability in CS Education, 2025 SIGCSE Technical Symposium.',
+          url: null,
+          urlLabel: null
+        },
+        {
+          year: '2023',
+          category: 'workshops',
+          badge: 'EmpowerMN CS 2023 · Workshop',
+          title: 'Intro to CS/CT',
+          authors: 'Cannady, J. L., & Schonfield, P.',
+          venue: 'EmpowerMN CS, National Center for Computer Science Education, College of St. Scholastica.',
+          url: null,
+          urlLabel: null
+        },
+        {
+          year: '2021',
+          category: 'workshops',
+          badge: 'National Math and Science Initiative · Workshop',
+          title: 'Virtual NMSI K-8 CS Integrated Teacher Professional Development ',
+          authors: 'Cannady, J. L.',
+          venue: 'Online (Virtual), National Math and Science Initiative',
+          url: null,
+          urlLabel: null
+        },
+        {
+          year: '2020',
+          category: 'workshops',
+          badge: 'National Math and Science Initiative · Workshop',
+          title: 'NMSI K-8 CS Integrated Teacher Professional Development ',
+          authors: 'Cannady, J. L.',
+          venue: 'Dallas, Texas',
+          url: null,
+          urlLabel: null
+        },
+        {
+          year: '2018',
+          category: 'workshops',
+          badge: 'University of Texas Austin · Workshop',
+          title: 'UTeach AP Computer Science Principles Summer Institute',
+          authors: 'Cannady, J. L.',
+          venue: 'Honolulu, Hawaii; New York City, New York',
+          url: null,
+          urlLabel: null
+        },
+        {
+          year: '2017',
+          category: 'workshops',
+          badge: 'University of Texas Austin · Workshop',
+          title: 'UTeach AP Computer Science Principles Summer Institute',
+          authors: 'Cannady, J. L.',
+          venue: 'Austin, Texas; Seattle, Washington',
+          url: null,
+          urlLabel: null
+        },
+        {
+          year: '2016',
+          category: 'workshops',
+          badge: 'University of Texas Austin · Workshop',
+          title: 'UTeach AP Computer Science Principles Summer Institute',
+          authors: 'Cannady, J. L.',
+          venue: 'San Antonio, Texas; Irvine, California; Fayetteville, Arkansas',
+          url: null,
+          urlLabel: null
+        },
       ];
+
+      publications.sort((a, b) => Number(b.year) - Number(a.year));
 
       let activeFilter = 'all';
       let searchQuery = '';
@@ -1252,10 +1167,12 @@
         pubListEl.innerHTML = filtered
           .map((item) => {
             const badgeStyle =
-              item.category === 'keynotes'
+              item.category === 'curriculum'
                 ? 'bg-ochre/15 text-ochre'
-                : item.category === 'ag-cs'
-                ? 'bg-homestead/12 text-homestead'
+                : item.category === 'workshops'
+                ? 'bg-homestead text-white'
+                : item.category === 'presentations'
+                ? 'bg-harbor text-white'
                 : 'bg-mint text-harbor';
 
             const linkHtml = item.url
@@ -1369,14 +1286,14 @@
         btn.addEventListener('click', () => {
           try {
             const tempInput = document.createElement('input');
-            tempInput.value = 'jcannady@umn.edu';
+            tempInput.value = 'cannady.justin@gmail.com';
             document.body.appendChild(tempInput);
             tempInput.select();
             document.execCommand('copy');
             document.body.removeChild(tempInput);
-            showToast('Copied! jcannady@umn.edu');
+            showToast('Copied! cannady.justin@gmail.com');
           } catch (err) {
-            showToast('Email: jcannady@umn.edu');
+            showToast('Email: cannady.justin@gmail.com');
           }
         });
       });
